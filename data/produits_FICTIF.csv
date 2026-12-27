@@ -1,0 +1,33 @@
+﻿SKU;Produit;Categorie;Fournisseur;Cout_unitaire_FCFA;Prix_vente_FCFA;Delai_annonce_jours;Stock_initial
+SKU-001;Riz brisé 50 kg;Alimentaire;Fournisseur A;15800;17500;5;105
+SKU-002;Huile végétale 5 L (carton 4);Alimentaire;Fournisseur A;21000;24000;5;139
+SKU-003;Sucre 50 kg;Alimentaire;Fournisseur A;26000;28000;5;44
+SKU-004;Farine de blé 25 kg;Alimentaire;Fournisseur A;11500;13000;6;90
+SKU-005;Pâtes alimentaires (carton 20);Alimentaire;Fournisseur B;9800;11200;7;69
+SKU-006;Concentré de tomate (carton 24);Alimentaire;Fournisseur B;14500;16500;7;105
+SKU-007;Lait en poudre 400 g (carton 24);Alimentaire;Fournisseur B;32000;38000;7;94
+SKU-008;Yaourt 125 ml (pack 24);Alimentaire;Fournisseur B;3600;4800;3;123
+SKU-009;Biscuits (carton 48);Alimentaire;Fournisseur B;12500;15000;7;46
+SKU-010;Eau minérale 1,5 L (carton 6);Boissons;Fournisseur C;1400;1800;4;459
+SKU-011;Jus de fruits 1 L (carton 12);Boissons;Fournisseur C;5800;7200;4;126
+SKU-012;Boisson gazeuse 33 cl (casier 24);Boissons;Fournisseur C;5300;6500;4;126
+SKU-013;Thé en sachets (carton 24);Boissons;Fournisseur C;8200;9800;6;68
+SKU-014;Café moulu 250 g (carton 20);Boissons;Fournisseur C;17000;20000;6;52
+SKU-015;Savon de lessive 1 kg (carton 12);Hygiène;Fournisseur D;6900;7800;8;109
+SKU-016;Eau de javel 1 L (carton 12);Hygiène;Fournisseur D;4000;5400;8;175
+SKU-017;Papier toilette (pack 12);Hygiène;Fournisseur D;2700;3600;8;178
+SKU-018;Détergent en poudre 2 kg (carton 6);Hygiène;Fournisseur D;7400;9000;8;68
+SKU-019;Dentifrice (carton 48);Hygiène;Fournisseur D;18500;22000;9;49
+SKU-020;Savon de toilette (carton 72);Hygiène;Fournisseur D;14000;16500;9;78
+SKU-021;Paracétamol 500 mg (boîte 100);Pharmacie;Fournisseur E;1800;2600;5;180
+SKU-022;Sérum physiologique (boîte 20);Pharmacie;Fournisseur E;2200;3000;5;201
+SKU-023;Solution hydroalcoolique 500 ml (carton 12);Pharmacie;Fournisseur E;9000;11500;6;96
+SKU-024;Pansements (boîte 100);Pharmacie;Fournisseur E;1500;2200;5;132
+SKU-025;Vitamine C (boîte 30);Pharmacie;Fournisseur E;2500;3600;5;62
+SKU-026;Antipaludique (boîte 24);Pharmacie;Fournisseur E;3200;4500;6;266
+SKU-027;Lampe solaire;Maison;Fournisseur F;6500;9000;12;139
+SKU-028;Bougies (carton 100);Maison;Fournisseur F;8000;10500;10;26
+SKU-029;Seau plastique 10 L;Maison;Fournisseur F;1100;1700;10;159
+SKU-030;Natte tressée;Maison;Fournisseur F;2800;4000;12;100
+SKU-031;Ventilateur de table;Maison;Fournisseur F;14000;19000;14;44
+SKU-032;Moustiquaire imprégnée (lot 10);Maison;Fournisseur F;12000;16000;12;41
